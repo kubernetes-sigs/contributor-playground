@@ -4,26 +4,26 @@ This exercise is designed for students to learn how issues are used in the Kuber
 
 ## Preparation before the exercise
 
-1. Create a folder named after the current New Contributor Workshop (e.g. "Seattle-18") with an OWNERS file containing all the NCW teachers as Approvers.
-1. Before the NCW starts, put a notepad and pens on each table.  Label the first few sheets of the notepad with `TABLE #` corresponding to the table number.
-2. Just after the introductions, have everyone write on the notepads as follows:
+1. Create a folder named after the current New Contributor Workshop (e.g. "Seattle-18") with an OWNERS file containing all the NCW teachers as approvers.
+2. Before the NCW starts, put a notepad and pens on each table.  Label the first few sheets of the notepad with `TABLE #` corresponding to the table number.
+3. Just after the introductions, have everyone write on the notepads as follows:
   - put their GitHub handle
   - if they have *already contributed* to Kubernetes before, add a star by their name
-3. Collect all the notepads at an appropriate break.
-4. An NCW teacher should add some folks from the list of GitHub handles as either reviewers or approvers to the OWNERS file in the appropriate `contributor-playground` folder:
+4. Collect all the notepads at an appropriate break.
+5. An NCW teacher should add some folks from the list of GitHub handles as either reviewers or approvers to the OWNERS file in the appropriate `contributor-playground` folder:
   - there should be 2 approvers per table
-  - there should be at least 2 Reviewers per table
+  - there should be at least 2 reviewers per table
   - folks with a star should be favored as approvers
   - use comments to mark the groups at each table
-5. Create a PR for the OWNERs file change, and get another Contribex admin to approve it.  This may require making sure that another approver will be present.
+6. Create a PR for the OWNERS file change, and get another Contribex admin to approve it.  This may require making sure that another approver will be present.
 
-## Create An Issue
+## Create an Issue
 
 1. The students at the table should choose two of their number to create issues (three if 10-person tables).
-3. These students should create a new issue related to something in the contributor-playground repository.  Most will create an issue titled "Need to create an introduction file for THEIRNAME", but others may choose to create issues about other things.  Do try to create an issue that can be utilized in the Pull Request exercise later.
-4. The title and description of the issue should be explicit and descriptive of what needs to be done/changed.
+2. These students should create a new issue related to something in the contributor-playground repository.  Most will create an issue titled "Need to create an introduction file for THEIRNAME", but others may choose to create issues about other things.  Do try to create an issue that can be utilized in the Pull Request exercise later.
+3. The title and description of the issue should be explicit and descriptive of what needs to be done/changed.
 4. The issue creators should attempt to `/assign` someone at the table.  Notice that you cannot do this.  Discuss what this means for Org Membership.  Instead, you should "cc" several people at the table.
-4. The other students should then practice commenting on, and reviewing, those issues, including:
+5. The other students should then practice commenting on, and reviewing, those issues, including:
   - adding a SIG and Kind (e.g. "/sig contributor-experience", "/kind documentation")
   - making comments
   - adding /lgtm to indicate support for the issue
